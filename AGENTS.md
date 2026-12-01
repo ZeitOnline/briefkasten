@@ -30,8 +30,7 @@ Settings precedence: constructor kwargs > `settings.yaml` > defaults.
 - The status is a three-digit code plus text in `drops/<id>/status`, written by both Python and
   the shell scripts in `application/middleware_scripts/`. Ranges drive the flow: `< 500` fine,
   `500–599` cleansing failed, `605`/`610` SMTP, `800` at least one attachment not cleansible,
-  `900` success. `docs/application/workings.md` explains the intent; the individual codes there
-  differ from the code, `dropbox.py` and the scripts are authoritative.
+  `900` success. `docs/application/workings.md` explains the individual codes and their intent.
 - `cleanup()` removes everything from the drop except status, editor token and replies.
 - `janitor` (daily cron in the worker jail) writes `drop_root/metrics`, which the `/metrics` route
   serves as a static file, and deletes drops older than a fixed 365 days (1 day for watchdog drops).
@@ -62,7 +61,7 @@ outcome (`299` default, `800`, `540`, anything else fails with that code) — se
 The `Dockerfile` target `backend-testing` has `ENTRYPOINT ["tox"]` and is what `testing.yaml`
 builds for the shared `build-test-push` workflow. On branches, `backend-tests.yaml` only triggers
 for `application/`, Docker and workflow paths; `watchdog/` and `deployment/` changes run no tests.
-`watchdog/` has a `tox.ini` but no tests.
+The tests of `watchdog/` (`cd watchdog && uv run pytest`) are only run locally.
 
 ## Running locally
 
@@ -76,8 +75,7 @@ root `var/drop_root/settings.yaml` uses the mocked cleanser (`fs_bin_path: brief
 package that is neither in this repo nor in `uv.lock`; `Dropbox` loads `editor_email.j2` from it,
 so it has to be installed or the value changed before drops can be processed.
 
-Stale leftovers: `application/Makefile` targets reference a `setup.py` that no longer exists,
-`docs/application/develop.md` and `i18n.md` describe the Python 2.7/buildout setup, and
+Stale leftovers: `application/Makefile` targets reference a `setup.py` that no longer exists and
 `docs/deployment/monitoring.md` describes the old IMAP-polling watchdog. `.travis.yml` is unused.
 
 ## Theming
