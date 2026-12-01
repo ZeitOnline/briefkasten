@@ -3,5 +3,12 @@
   "extends": [
     "github>zeitonline/renovate-config//eng/default",
     "github>zeitonline/renovate-config//eng/python"
+  ],
+  "packageRules": [
+    {
+      "matchFileNames": ["deployment/pyproject.toml"],
+      "matchDepTypes": ["requires-python"],
+      "enabled": false
+    }
   ]
 }
