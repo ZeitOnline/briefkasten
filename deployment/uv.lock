@@ -4,19 +4,19 @@ requires-python = "==3.12.*"
 
 [[package]]
 name = "ansible"
-version = "7.7.0"
+version = "9.13.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "ansible-core" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/39/47/bef8fd8bc2b6e7b5058b61565959c91819eccb8be119a66f8524c0252c62/ansible-7.7.0.tar.gz", hash = "sha256:9c206ba515f13a0cc9c919d496218ba26df581755bdc39be85b074066c699a02", size = 40709642, upload-time = "2023-06-22T12:42:41.493Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/d1/63/a136e8c5ff5768c26edb2098dca116bd9cf430d8921fbbc4e199dca51655/ansible-9.13.0.tar.gz", hash = "sha256:b389a97d1e85c2b2ad6ace9e94f410111f69cc5aa3845c930c873b34c0ddd6e2", size = 41412371, upload-time = "2024-12-03T18:14:06.342Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f5/0f/fd3546905e2fae6fa8fc646d6698887c8e31f625d1016936f984223d2d95/ansible-7.7.0-py3-none-any.whl", hash = "sha256:4f8d346db1b6cec0f30b77935b3dce5633d76881186da839b58b34b48a089b92", size = 46043675, upload-time = "2023-06-22T12:07:41.5Z" },
+    { url = "https://files.pythonhosted.org/packages/1b/0d/83f1bd6f90d3d5e0ff62f53743ecfc51d199cc9fb6e4992a3ce1dd15b6ac/ansible-9.13.0-py3-none-any.whl", hash = "sha256:b64c6e8cad0171576e0ed4b1fd48a5dc551128580dbb979d0e8b4cd85b969074", size = 51544382, upload-time = "2024-12-03T18:14:01.758Z" },
 ]
 
 [[package]]
 name = "ansible-core"
-version = "2.14.18"
+version = "2.16.20"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "cryptography" },
@@ -25,9 +25,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "resolvelib" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/de/72/8a612ed5e13c376eebfc08a07994b66eb6d4fed98f368e828a191e06fa12/ansible_core-2.14.18.tar.gz", hash = "sha256:a953acb0db9e851c7044da9876b98924b7c2941148cab0c45f094309f17f8fd7", size = 3116929, upload-time = "2024-11-04T18:36:50.019Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/91/31/79684a442d217bf021853a0cf0e9928f01affb5cc207a795e8751c46cbcb/ansible_core-2.16.20.tar.gz", hash = "sha256:2d52121c87e744cf8d01464bf1ed4a7f26c9e95f430633ea0ee9e033583ee4be", size = 3187322, upload-time = "2026-11-02T16:09:44.45Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/12/54/08580cf5131b81a5275d2b7db76de0fc210e05b5edd2ef78776f7dcfc2c1/ansible_core-2.14.18-py3-none-any.whl", hash = "sha256:5219ab3f415790ad63e1485532ce9911c669c934a20e8ee4fb869ee9e2c28e10", size = 2219505, upload-time = "2024-11-04T18:36:47.504Z" },
+    { url = "https://files.pythonhosted.org/packages/1f/c5/a718f9b12ddef6dd9bd48cd060a7c8198eb2e0cc7e79e890bccd298b18ff/ansible_core-2.16.20-py3-none-any.whl", hash = "sha256:7a6fcaba5fbc002013ddbd2053f35c5b1b03aa7fb9e9cec55b620dc61e560158", size = 2266083, upload-time = "2026-11-02T16:09:42.665Z" },
 ]
 
 [[package]]
@@ -118,11 +118,11 @@ lint = [
 [package.metadata]
 requires-dist = [
     { name = "ansible" },
-    { name = "ansible-core", specifier = "<2.15" },
-    { name = "bsdploy", git = "https://github.com/witsch/bsdploy.git?rev=use-extra-zfs-properties" },
+    { name = "ansible-core", specifier = "<2.17" },
+    { name = "bsdploy", git = "https://github.com/kabbeck/bsdploy.git?rev=84fcf2e75434dc539f4a6e37d01784bbb12b673c" },
     { name = "keyring" },
     { name = "ploy", git = "https://github.com/witsch/ploy.git?rev=python-3.12-fixes" },
-    { name = "ploy-ansible", git = "https://github.com/ployground/ploy_ansible.git?rev=d8e54684989ccbdd5ba5aa7c0a4eaa20c9cc3176" },
+    { name = "ploy-ansible", git = "https://github.com/kabbeck/ploy_ansible.git?rev=6c7946219622e3e8dd3809ca73446f69d5bf70b8" },
     { name = "ploy-ec2" },
     { name = "setuptools", specifier = "<85" },
 ]
@@ -138,7 +138,7 @@ lint = [
 [[package]]
 name = "bsdploy"
 version = "3.0.0"
-source = { git = "https://github.com/witsch/bsdploy.git?rev=use-extra-zfs-properties#be81c5b1863e2114433a0102c781918b09993b17" }
+source = { git = "https://github.com/kabbeck/bsdploy.git?rev=84fcf2e75434dc539f4a6e37d01784bbb12b673c#84fcf2e75434dc539f4a6e37d01784bbb12b673c" }
 dependencies = [
     { name = "ansible" },
     { name = "backports-lzma" },
@@ -425,7 +425,7 @@ dependencies = [
 [[package]]
 name = "ploy-ansible"
 version = "2.1.0.dev0"
-source = { git = "https://github.com/ployground/ploy_ansible.git?rev=d8e54684989ccbdd5ba5aa7c0a4eaa20c9cc3176#d8e54684989ccbdd5ba5aa7c0a4eaa20c9cc3176" }
+source = { git = "https://github.com/kabbeck/ploy_ansible.git?rev=6c7946219622e3e8dd3809ca73446f69d5bf70b8#6c7946219622e3e8dd3809ca73446f69d5bf70b8" }
 dependencies = [
     { name = "ansible-core" },
     { name = "execnet" },
