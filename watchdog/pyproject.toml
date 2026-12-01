@@ -41,5 +41,8 @@ target-version = "py314"
 select = ["A", "B", "C4", "E", "EXE", "F", "FIX", "G", "PT", "S", "T10", "T20", "UP"]
 ignore = ["C408", "FIX002", "G001", "G004", "UP025"]
 
+[tool.ruff.lint.per-file-ignores]
+"src/watchdog/briefkasten_watchdog/test_*.py" = [ "PT013", "S101" ]
+
 [tool.uv]
 package = true
