@@ -8,7 +8,7 @@ The virtual machine is started from the official FreeBSD arm64 VM image, which i
 
 - The virtual machine runs FreeBSD for arm64, whereas the regular installation targets amd64. Packages are installed from the arm64 repository.
 - The virtual machine is not installed via mfsBSD, so `make bootstrap` is not part of this setup. The steps that bootstrapping usually takes care of (installing the SSH key, installing Python and enabling `pf`) happen on the first boot of the virtual machine instead.
-- Software emulation is slow. A complete run takes about an hour: the first boot around ten minutes including a reboot after installing updates, `make configure-host` and `make start-jails` around ten minutes each and `make configure-jails` around twenty.
+- Software emulation is slow. A complete run takes between one and one and a half hours: the first boot around ten minutes including a reboot after installing updates, `make configure-host` and `make start-jails` up to ten minutes each and `make configure-jails` between twenty and forty-five.
 
 ## Starting the virtual machine
 
