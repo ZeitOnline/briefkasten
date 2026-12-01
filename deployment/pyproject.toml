@@ -4,7 +4,7 @@ version = "0.4.0"
 requires-python = ">=3.12,<3.13"
 dependencies = [
     "ansible",
-    "ansible-core<2.15",
+    "ansible-core<2.17",
     "bsdploy",
     "keyring",
     "ploy",
@@ -14,9 +14,9 @@ dependencies = [
 ]
 
 [tool.uv.sources]
-bsdploy = { git = "https://github.com/witsch/bsdploy.git", rev = "use-extra-zfs-properties" }
+bsdploy = { git = "https://github.com/kabbeck/bsdploy.git", rev = "84fcf2e75434dc539f4a6e37d01784bbb12b673c" }
 ploy = { git = "https://github.com/witsch/ploy.git", rev = "python-3.12-fixes" }
-ploy-ansible = { git = "https://github.com/ployground/ploy_ansible.git", rev = "d8e54684989ccbdd5ba5aa7c0a4eaa20c9cc3176" }
+ploy-ansible = { git = "https://github.com/kabbeck/ploy_ansible.git", rev = "6c7946219622e3e8dd3809ca73446f69d5bf70b8" }
 
 [tool.ruff]
 line-length = 92
