@@ -118,7 +118,7 @@ lint = [
 [package.metadata]
 requires-dist = [
     { name = "ansible" },
-    { name = "ansible-core", specifier = "<2.17" },
+    { name = "ansible-core", specifier = "<2.23" },
     { name = "bsdploy", git = "https://github.com/kabbeck/bsdploy.git?rev=84fcf2e75434dc539f4a6e37d01784bbb12b673c" },
     { name = "keyring" },
     { name = "ploy", git = "https://github.com/witsch/ploy.git?rev=python-3.12-fixes" },
