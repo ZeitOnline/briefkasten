@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.6.0](https://github.com/ZeitOnline/briefkasten/compare/0.5.0...0.6.0) (2026-12-09)
+
+
+### Features
+
+* **watchdog:** extend prometheus metrics ([#534](https://github.com/ZeitOnline/briefkasten/issues/534)) ([86bc703](https://github.com/ZeitOnline/briefkasten/commit/86bc703851be3c772baaede5116ef5abae23dcfd))
+
+
+### Bug Fixes
+
+* **deployment:** extend submission form validity to 30 minutes ([#565](https://github.com/ZeitOnline/briefkasten/issues/565)) ([7453e9f](https://github.com/ZeitOnline/briefkasten/commit/7453e9f8b9d6eaeec57f710a943b9c0e18dc6b5f))
+* document watchdog recipient and theme path in the base configuration ([#563](https://github.com/ZeitOnline/briefkasten/issues/563)) ([672d73b](https://github.com/ZeitOnline/briefkasten/commit/672d73b43d19f2404e8f3ae4574b087cd5ac6709))
+* **watchdog:** exempt tests from the assert and pytest import lint rules ([#567](https://github.com/ZeitOnline/briefkasten/issues/567)) ([4132262](https://github.com/ZeitOnline/briefkasten/commit/4132262ca51bd8038a23dd04f1a164273104b720))
+* **watchdog:** push last_success only from the receiver ([#566](https://github.com/ZeitOnline/briefkasten/issues/566)) ([82a875d](https://github.com/ZeitOnline/briefkasten/commit/82a875dc5fae97c0768fe6a83f39819b14ce4c8f))
+* **watchdog:** push metrics under a per-command grouping key ([c2e0a4c](https://github.com/ZeitOnline/briefkasten/commit/c2e0a4c3b6191bce33c4c76362b53b97ef481096))
+
+
+### Documentation
+
+* update documentation to the current state of the project ([#561](https://github.com/ZeitOnline/briefkasten/issues/561)) ([aef5283](https://github.com/ZeitOnline/briefkasten/commit/aef5283c116be0ea92d8d98289b70478223fd929))
+
 ## [0.5.0](https://github.com/ZeitOnline/briefkasten/compare/0.4.0...0.5.0) (2026-08-20)
 
 
