@@ -272,11 +272,11 @@ wheels = [
 
 [[package]]
 name = "soupsieve"
-version = "4.1.3"
+version = "4.1.4"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/82/77/d59ca6aa338bdd8d880234d15b7c466cb176e44502899a9df81ba2e13cd0/soupsieve-4.1.3.tar.gz", hash = "sha256:13f70186c8f40bf8d0ff7bbab09a18fb149600b465269207b5e5b588f55fda08", size = 181564, upload-time = "2026-11-20T12:58:27.613Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0c/68/ea74670eae744f7da505778c4e555dbd7b59bf4458342f56fded9fac09f0/soupsieve-4.1.4.tar.gz", hash = "sha256:9f12cb9fabef3bbde8eea07539412512960fe2320d67834b3c5be71d9aea522f", size = 189763, upload-time = "2026-12-01T16:02:51.365Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/f6/f7/be207468cac6ad79389f36cf1fce4f2836960df91659979ec486c727bb2e/soupsieve-4.1.3-py3-none-any.whl", hash = "sha256:7a390d1a57d1ab7bb228531e9b8a750a5ebf87db774e0ef6faeeac057d22a5bf", size = 59792, upload-time = "2026-11-20T12:58:26.459Z" },
+    { url = "https://files.pythonhosted.org/packages/e6/50/3ff53ec2d16bac3a7b21def7c2773a32a5aebe45d01c6adf96b685cb6504/soupsieve-4.1.4-py3-none-any.whl", hash = "sha256:03bbb16915c1e13a4746fdc84a97e5999888aae3208516604d7bfc786aba0aef", size = 62119, upload-time = "2026-12-01T16:02:49.801Z" },
 ]
 
 [[package]]
@@ -337,14 +337,14 @@ wheels = [
 
 [[package]]
 name = "zope-cachedescriptors"
-version = "6.0"
+version = "6.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "setuptools" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/31/2a/4f02f5589b2312cddad6a0a11236e465eba28234965341537502389f86f7/zope_cachedescriptors-6.0.tar.gz", hash = "sha256:9bb2a04fd0037a861a8e368e51aa60a3b9d2f4ccbf7b793070df5cc79dde1f74", size = 14053, upload-time = "2025-09-12T06:58:00.593Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/89/db/781ab45727cc49e4718ede40e34bee9346940a23ea45e81cc8c111feded3/zope_cachedescriptors-6.1.tar.gz", hash = "sha256:1dfde13fc82c00434cf45c1779f52f862f6b510b71d7d0e846da830c97269c6d", size = 11993, upload-time = "2026-12-03T08:01:29.898Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/06/86/6d2180496ffb40c006120c4042e2702b9fcd525cb66fa46ea41bf51f8085/zope_cachedescriptors-6.0-py3-none-any.whl", hash = "sha256:23c6c276d756ac017e7a72a736a292415bd64d63f90dc8f9a8122ac05e4d1a52", size = 12591, upload-time = "2025-09-12T06:57:58.941Z" },
+    { url = "https://files.pythonhosted.org/packages/ec/00/0e2dc4f6d126737ef0abba1dba9b78614ca25b43c12b35adbf53ae0e083f/zope_cachedescriptors-6.1-py3-none-any.whl", hash = "sha256:65696497faad6cee050203fed40155855b68c60c90d1782a4e6f400855429003", size = 10436, upload-time = "2026-12-03T08:01:28.54Z" },
 ]
 
 [[package]]
